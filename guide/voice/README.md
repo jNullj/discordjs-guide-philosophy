@@ -56,36 +56,28 @@ Outside a development environment, it is recommended for you to use `@discordjs/
 
 If you're struggling to install these dependencies, make sure you have build tools installed first. On Windows, this is as easy as running the following command!
 
-<CodeGroup>
-  <CodeGroupItem title="npm">
-
+:::: code-group
+::: code-group-item npm
 ```sh:no-line-numbers
 npm install --global --production --add-python-to-path windows-build-tools
 ```
-
-  </CodeGroupItem>
-  <CodeGroupItem title="yarn">
-
+:::
+::: code-group-item yarn
 ```sh:no-line-numbers
 yarn global add --production --add-python-to-path windows-build-tools
 ```
-
-  </CodeGroupItem>
-  <CodeGroupItem title="pnpm">
-
+:::
+::: code-group-item pnpm
 ```sh:no-line-numbers
 pnpm add --global --production --add-python-to-path windows-build-tools
 ```
-
-  </CodeGroupItem>
-  <CodeGroupItem title="bun">
-
+:::
+::: code-group-item bun
 ```sh:no-line-numbers
 bun add --global --production --add-python-to-path windows-build-tools
 ```
-
-  </CodeGroupItem>
-</CodeGroup>
+:::
+::::
 :::
 
 ## Debugging Dependencies
